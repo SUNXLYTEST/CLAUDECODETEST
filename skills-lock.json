@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skills": {
+    "banner-creator": {
+      "source": "resciencelab/opc-skills",
+      "sourceType": "github",
+      "skillPath": "skills/banner-creator/SKILL.md",
+      "computedHash": "3317d6f406a63324d5913ba2241e88367df1304e7697476ce4c067f51adb96ca"
+    },
+    "design-lab": {
+      "source": "0xdesign/design-plugin",
+      "sourceType": "github",
+      "skillPath": "design-and-refine/skills/design-lab/SKILL.md",
+      "computedHash": "2f91bff63e6e749642f966510755b8912d5d53e56de3f0fb4a86bc8c604da192"
+    },
+    "hello-world": {
+      "source": "bas/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/hello-world/SKILL.md",
+      "computedHash": "c44bd1ccbd93060d200f810f73f0b00b98b1916426ad0368af2ec68cacd2e383"
+    },
+    "poster-design-generation": {
+      "source": "eachlabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/poster-design-generation/SKILL.md",
+      "computedHash": "e2adfaeee3d700c6899a6c1c100e6c2de3d765f0f8845ac5a7a40a74c7294202"
+    },
+    "poster-designer": {
+      "source": "xorbitsai/xagent",
+      "sourceType": "github",
+      "skillPath": "src/xagent/skills/builtin/poster-design/SKILL.md",
+      "computedHash": "f11153faf06c6eaae49cdce424db8e2c38abb29fe4806ab720cc2a28377272f7"
+    },
+    "poster-hero": {
+      "source": "nexu-io/open-design",
+      "sourceType": "github",
+      "skillPath": "skills/poster-hero/SKILL.md",
+      "computedHash": "54894f2e8cbb9b3ce0da41b459ea8bdba6438b533d5a4976b03c08eeac81c504"
+    },
+    "skill-creator": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "computedHash": "5ea13a6d9f0d4bb694405d79acd00cadec0d21bb138c4dd10fcf3c500cb835c2"
+    },
+    "travel-planner": {
+      "source": "ailabs-393/ai-labs-claude-skills",
+      "sourceType": "github",
+      "skillPath": "packages/skills/travel-planner/SKILL.md",
+      "computedHash": "8320b1c4b544113788926eee4cb7a31ed1f354227d59cd9f880a51a0c02e101d"
+    },
+    "video-poster-design": {
+      "source": "agentara/skills",
+      "sourceType": "github",
+      "skillPath": "skills/aigc/video-poster-design/SKILL.md",
+      "computedHash": "720d64986593655485fe48d420a34cc8930b7732d78bb6d55c9e1fae4a5356cc"
+    }
+  }
+}
